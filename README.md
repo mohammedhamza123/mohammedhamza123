@@ -1,36 +1,34 @@
 <div align="center">
 
-# Mohammed Hamza
-### Software Engineer · Flutter & FastAPI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:123A6B,100:1E5FBF&height=180&section=header&text=Mohammed%20Hamza&fontSize=42&fontColor=E8F1FF&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20Flutter%20%26%20FastAPI&descSize=16&descAlignY=60&descColor=A8C5E8" alt="header"/>
 
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![C++](https://img.shields.io/badge/C%2B%2B-Basics-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-Basics-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![PHP](https://img.shields.io/badge/PHP-Basics-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
-[![HTML5](https://img.shields.io/badge/HTML5-Basics-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-Basics-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
-[![GitHub](https://img.shields.io/badge/GitHub-mohammedhamza123-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/mohammedhamza123)
-
-Building end-to-end institutional products — from polished mobile UX to reliable realtime APIs.
+<img src="https://img.shields.io/badge/Flutter-0B1F3A?style=for-the-badge&logo=flutter&logoColor=5EC8F8" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Dart-0B1F3A?style=for-the-badge&logo=dart&logoColor=40C4FF" alt="Dart"/>
+<img src="https://img.shields.io/badge/Python-0B1F3A?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=postgresql&logoColor=4FC3F7" alt="SQL"/>
+<img src="https://img.shields.io/badge/C%2B%2B%20Basics-0B1F3A?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++"/>
+<img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS%20Basics-0B1F3A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Web"/>
+<img src="https://img.shields.io/badge/PHP%20Basics-0B1F3A?style=for-the-badge&logo=php&logoColor=8892BF" alt="PHP"/>
 
 </div>
 
----
+<br/>
 
-## About
+<div align="center">
 
-Software engineer focused on **practical systems** for schools, queues, graduate tracking, and civic services.  
-I ship features across the full stack with clean architecture, clear APIs, and production-minded delivery.
+### About
+
+Software engineer building **end-to-end institutional products** —  
+from polished mobile UX to reliable realtime APIs.
 
 | | |
-|---|---|
-| **Focus** | Mobile + API product ownership |
+|:---:|:---:|
+| **Focus** | Mobile + API ownership |
 | **Strengths** | Realtime UX · Clean architecture · Fast delivery |
-| **Stack** | Flutter / BLoC · FastAPI · SQL · SQLAlchemy · JWT · WebSocket · FCM |
+| **Core stack** | Flutter / BLoC · FastAPI · SQL · WebSocket · FCM |
+
+</div>
 
 ---
 
@@ -141,5 +139,7 @@ Firebase Cloud Messaging · REST APIs · Git · Clean Architecture
 **Open to roles** where I can own mobile + API features and ship reliable product experiences.
 
 [View repositories](https://github.com/mohammedhamza123?tab=repositories) · [QMS](https://github.com/mohammedhamza123/QMS)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:123A6B,100:0B1F3A&height=100&section=footer" alt="footer"/>
 
 </div>
