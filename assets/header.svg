@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Mohammed Hamza">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="55%" stop-color="#123A6B"/>
+      <stop offset="100%" stop-color="#1E5FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="90" fill="#5EC8F8" fill-opacity="0.08"/>
+  <circle cx="80" cy="180" r="70" fill="#A8C5E8" fill-opacity="0.08"/>
+  <text x="600" y="95" text-anchor="middle" fill="#E8F1FF" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Mohammed Hamza</text>
+  <text x="600" y="140" text-anchor="middle" fill="#A8C5E8" font-family="Segoe UI, Arial, sans-serif" font-size="22">Software Engineer · Flutter &amp; FastAPI</text>
+  <rect x="480" y="165" width="240" height="4" rx="2" fill="#5EC8F8" fill-opacity="0.7"/>
+</svg>
