@@ -8,6 +8,11 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![C++](https://img.shields.io/badge/C%2B%2B-Basics-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Basics-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![PHP](https://img.shields.io/badge/PHP-Basics-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
+[![HTML5](https://img.shields.io/badge/HTML5-Basics-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Basics-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
 [![GitHub](https://img.shields.io/badge/GitHub-mohammedhamza123-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/mohammedhamza123)
 
 Building end-to-end institutional products — from polished mobile UX to reliable realtime APIs.
@@ -25,7 +30,7 @@ I ship features across the full stack with clean architecture, clear APIs, and p
 |---|---|
 | **Focus** | Mobile + API product ownership |
 | **Strengths** | Realtime UX · Clean architecture · Fast delivery |
-| **Stack** | Flutter / BLoC · FastAPI · SQLAlchemy · JWT · WebSocket · FCM · C++ (basics) |
+| **Stack** | Flutter / BLoC · FastAPI · SQL · SQLAlchemy · JWT · WebSocket · FCM |
 
 ---
 
@@ -110,10 +115,13 @@ TypeScript Education Frontend
 Flutter · Dart · BLoC · get_it · Dio · go_router
 
 **Backend**  
-Python · FastAPI · SQLAlchemy · SQLite · JWT · WebSocket
+Python · FastAPI · SQL · SQLAlchemy · SQLite · JWT · WebSocket
 
 **Languages**  
-C++ (basics) · Python · Dart
+Python · Dart · SQL
+
+**Web fundamentals (basics)**  
+HTML · CSS · JavaScript · PHP · C++
 
 **Platform & Delivery**  
 Firebase Cloud Messaging · REST APIs · Git · Clean Architecture
