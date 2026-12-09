@@ -7,6 +7,7 @@
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![C++](https://img.shields.io/badge/C%2B%2B-Basics-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![GitHub](https://img.shields.io/badge/GitHub-mohammedhamza123-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/mohammedhamza123)
 
 Building end-to-end institutional products — from polished mobile UX to reliable realtime APIs.
@@ -24,7 +25,7 @@ I ship features across the full stack with clean architecture, clear APIs, and p
 |---|---|
 | **Focus** | Mobile + API product ownership |
 | **Strengths** | Realtime UX · Clean architecture · Fast delivery |
-| **Stack** | Flutter / BLoC · FastAPI · SQLAlchemy · JWT · WebSocket · FCM |
+| **Stack** | Flutter / BLoC · FastAPI · SQLAlchemy · JWT · WebSocket · FCM · C++ (basics) |
 
 ---
 
@@ -110,6 +111,9 @@ Flutter · Dart · BLoC · get_it · Dio · go_router
 
 **Backend**  
 Python · FastAPI · SQLAlchemy · SQLite · JWT · WebSocket
+
+**Languages**  
+C++ (basics) · Python · Dart
 
 **Platform & Delivery**  
 Firebase Cloud Messaging · REST APIs · Git · Clean Architecture
