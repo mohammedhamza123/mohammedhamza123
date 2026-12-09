@@ -19,18 +19,6 @@
 
 <br/>
 
-<div align="center">
-
-### Runtime Defense
-
-<img src="./assets/battle.svg" alt="Professional snake and engineer defending backend SQL from a hacker, while Dart looks jealous" width="100%"/>
-
-<sub>SQL stays hidden behind the backend. The snake sanitizes. I fight on the API line. Dart is jealous of the spotlight.</sub>
-
-</div>
-
----
-
 ## About
 
 ```cpp
@@ -183,17 +171,6 @@ Visual explanations of core data structures.
 
 ---
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mohammedhamza123/mohammedhamza123/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-<sub>Professional contribution snake — regenerates daily from GitHub activity.</sub>
-
-</div>
-
----
 
 <div align="center">
 
