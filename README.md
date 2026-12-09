@@ -21,13 +21,52 @@
 
 ## About
 
-Software engineer building **end-to-end institutional products** — from polished mobile UX to reliable realtime APIs.
+```cpp
+#pragma once
 
-| | |
-|---|---|
-| **Focus** | Mobile + API ownership |
-| **Strengths** | Realtime UX · Clean architecture · Fast delivery |
-| **Core stack** | Flutter / BLoC · FastAPI · SQL · WebSocket · FCM |
+#include <string>
+#include <vector>
+
+namespace portfolio {
+
+class SoftwareEngineer {
+ public:
+  SoftwareEngineer()
+      : name_("Mohammed Hamza"),
+        role_("Software Engineer"),
+        focus_("Mobile + API ownership") {}
+
+  std::string mission() const {
+    return "Build end-to-end institutional products — "
+           "from polished mobile UX to reliable realtime APIs.";
+  }
+
+  std::vector<std::string> strengths() const {
+    return {
+        "Realtime UX",
+        "Clean architecture",
+        "Fast delivery",
+    };
+  }
+
+  std::vector<std::string> core_stack() const {
+    return {
+        "Flutter / BLoC",
+        "FastAPI",
+        "SQL",
+        "WebSocket",
+        "FCM",
+    };
+  }
+
+ private:
+  std::string name_;
+  std::string role_;
+  std::string focus_;
+};
+
+}  // namespace portfolio
+```
 
 ---
 
